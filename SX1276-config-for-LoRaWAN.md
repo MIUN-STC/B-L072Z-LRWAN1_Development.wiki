@@ -1,4 +1,9 @@
-|     | RegInvertIQ (0x33) bit 6   |                                           |
-| --- | ------------------------ | ----------------------------------------- |
-|     | 0                        | normal mode. Node to Node                 |
-|     | 1                        |  I and Q signals are inverted. Node to GW |
+| RegInvertIQ (0x33) bit 6 | Description                               |
+| ------------------------ | ----------------------------------------- |
+| 0                        | Normal mode. (Only for RX)<br/> Used for Node to Node communication.           |
+| 1                        | I and Q signals are inverted. (Only for RX)<br/> Used for Node to Gateway communication. Used in LoRaWAN<br/>  |
+
+## LoRaWAN Node to Gateway communication.
+
+* Set `RegInvertIQ (0x33) bit 6 = 1`
+* Set `RegSyncWord = 0x34`
