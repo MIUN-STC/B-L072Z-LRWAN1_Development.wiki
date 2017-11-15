@@ -1,3 +1,6 @@
+The SX1276 uses [IQ modulation or Quadrature modulation](https://en.wikipedia.org/wiki/Quadrature_modulation).
+The RegInvertIQ (0x33) bit 6 can swap I and Q for demodulation i.e. receive.
+
 | RegInvertIQ (0x33) bit 6 | Description                               |
 | ------------------------ | ----------------------------------------- |
 | 0                        | Normal mode. (Only for RX)<br/> Used for Node to Node communication.           |
